@@ -1,3 +1,2 @@
-first line
 second line
-
+deelted 1st line 
